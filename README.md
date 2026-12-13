@@ -2,7 +2,7 @@
 
 Toca el enlace y se descarga.
 
-## ATLAS 3D nuevo · 0.3.32
+## ATLAS 3D nuevo · 0.3.34
 
 - [Android (APK)](https://github.com/Daniel25r/atlas3d-descargas/raw/main/nuevo/ATLAS3D-Android.apk)
 - [Windows (ZIP)](https://github.com/Daniel25r/atlas3d-descargas/raw/main/nuevo/ATLAS3D-Windows.zip)
